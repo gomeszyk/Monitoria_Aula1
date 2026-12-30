@@ -1,10 +1,11 @@
 # 🐾 Monitoria — Introdução a React
 
-![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 
-Repositório de uma atividade de monitoria com um projeto inicial chamado **Cemitério de Pets**, criado para praticar a estrutura de uma aplicação React.
+Atividade de monitoria com um projeto inicial chamado **Cemitério de Pets**, utilizado para praticar a estrutura de uma aplicação React.
 
-## 📁 Estrutura
+## 📁 Estrutura principal
 
 ```text
 Monitoria_Aula1/
@@ -17,7 +18,9 @@ Monitoria_Aula1/
     └── package.json
 ```
 
-## ▶️ Executar
+## ▶️ Executar localmente
+
+É necessário ter Node.js e npm instalados.
 
 ```bash
 cd Cemiterio_de_Pets
@@ -25,10 +28,12 @@ npm install
 npm run dev
 ```
 
-Requer Node.js e npm. O Vite informará a URL do servidor local.
+O Vite exibirá no terminal o endereço local para abrir no navegador.
 
-## 📘 Status
+## 📘 Objetivo
 
-**Exercício inicial / em desenvolvimento.** O código atual contém principalmente a estrutura base e um componente de cabeçalho.
+Praticar a organização inicial de um projeto React, componentes e estrutura de arquivos.
+
+> Exercício introdutório de estudo, mantido como registro de aprendizado.
 
 [← Voltar ao perfil](https://github.com/gomeszyk)
